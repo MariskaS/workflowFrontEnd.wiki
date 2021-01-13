@@ -36,3 +36,59 @@ Array.prototype.myMap = function (cb) {
     return newArr;
 }
 ```
+
+# Imports
+**wrong:**
+```js
+import React, {useState, useEffect} from 'react'
+import Hero from '../../components/Hero'
+import axios from 'axios'
+import ANTONIO_PIC from '../../images/Antonio_Pic.jpg'
+import {Link} from 'react-router-dom'
+import Loading from '../../components/Loading'
+import ShowMore from 'react-show-more'
+import LinkedinIcon from 'mdi-react/LinkedinIcon'
+```
+
+**right:**    
+You do not need to insert comments as shown in the example, they are here just to explain how to group.
+```js
+// Vital packages for your component to work.
+import React, {useState, useEffect} from 'react'
+import axios from 'axios'
+
+// Additional packages.
+import {Link} from 'react-router-dom'
+import ShowMore from 'react-show-more'
+
+// Custom components created within this project
+import Loading from '../../components/Loading'
+import Hero from '../../components/Hero'
+
+// Then everything else, the groups are separated by blank lines.
+// Icons to icons and pictures to pictures, etc.
+import LinkedinIcon from 'mdi-react/LinkedinIcon'
+
+import profileImg from '../../images/Antonio_Pic.jpg'
+
+import '../../styles/pages/team.scss'
+```
+
+# .eslint
+Use [eslint-config-google](https://github.com/google/eslint-config-google)
+```js
+{
+  "parser": "babel-eslint",
+  "env": {
+    "es6": true,
+    "browser": true,
+    "node": true
+  },
+  "rules": {
+    "semi": "off",
+    "operator-linebreak": "off",
+    ...
+  },
+  "extends": ["eslint:recommended", "google"]
+}
+```
