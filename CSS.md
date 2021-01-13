@@ -84,13 +84,17 @@ body {
 </div>
 </details>
 
-### Implementation
-1. Ask the designer StyleGuide   
-If there is no StyleGuide, build it with HTML, it will speed up and simplify the work with the application in the future.  
-**Example**   
+### [Implementation - Step 1]: Ask the designer StyleGuide 
+If there is no StyleGuide, build it with HTML, it will speed up and simplify the work with the application in the future. 
+ 
+**Example [HTML StyleGuide]:**   
+![Example: HTML StyleGuide](https://github.com/MariskaS/workflowFrontEnd/blob/main/gif/HTMLStyleGuide.gif)   
+
+**Example [designer StyleGuide]:**   
 ![styleGuide](https://github.com/MariskaS/workflowFrontEnd/blob/main/img/styleGuide.jpg)  
 
-2. Write all colors from StyleGuide to `variables-theme.scss`  
+### [Implementation - Step 2]: Write all colors from StyleGuide to `variables-theme.scss` 
+
 **Example:** 
 ```
 :root {
