@@ -1,5 +1,5 @@
 # Variable storage system
-## 1. Create a structure in the project
+## 1. Build a structure
 ```
 styles/
   variables/
@@ -10,7 +10,8 @@ styles/
 
 ![variableStructure](https://github.com/MariskaS/workflowFrontEnd/blob/main/img/variableStructure.JPG) 
 
-**variables-theme.scss**
+## 2. variables-theme.scss  
+**Descripton:** 
 * Contains only colors;
 * Regardless of the preprocessor used, **color variables created in pure CSS**;
 
@@ -18,7 +19,7 @@ styles/
 <summary>Example: variables-theme.scss</summary>
 <div> 
 
-```css
+```
 :root {
   /*
   * Design palette.
@@ -83,14 +84,80 @@ body {
 </div>
 </details>
 
-**variables.scss**    
+### Implementation
+1. Ask the designer StyleGuide   
+If there is no StyleGuide, build it with HTML, it will speed up and simplify the work with the application in the future.  
+**Example**   
+![styleGuide](https://github.com/MariskaS/workflowFrontEnd/blob/main/img/styleGuide.jpg)  
+
+2. Write all colors from StyleGuide to `variables-theme.scss`  
+**Example:** 
+```
+:root {
+  /*
+  * Design palette.
+  */
+  --color-white: #fff;
+
+  --color-primary-light: #a5e4f6;
+  --color-primary: #a5e4f6;
+  --color-primary-dark: #0078ac;
+
+  --color-green-light: #d0e5aa;
+  --color-green: #79af03;
+  --color-green-dark: #5b8a00;
+
+  --color-orange-light: #ffe0b9;
+  --color-green: #ff8b00;
+  --color-green-dark: #e87c00;
+  ...
+}
+```
+
+**Rules:** 
+1. Add prefix to all color variable names `--color` (The ide hint system works better in this case);
+1. Divide your code into logical blocks with indentation;
+1. Write comments where needed;   
+1. Put `.` at the end of each comment `// Your comment here.` (so that the other developer understands that part of the comment has not been lost);
+
+**Example:**   
+```
+  /*
+  * Buttons.
+  */
+  // Primary.
+  --btn-primary-color: var(--color-white);
+  --btn-primary-border: var(--color-primary);
+  --btn-primary-bg: var(--color-primary);
+
+  --btn-primary-color--action: var(--color-white);
+  --btn-primary-border--action: var(--color-primary-dark);
+  --btn-primary-bg--action: var(--color-primary-dark);
+
+  // Secondary.
+  --btn-secondary-color: var(--color-primary);
+  --btn-secondary-border: var(--color-primary);
+  --btn-secondary-bg: transparent;
+
+  --btn-secondary-color--action: var(--color-white);
+  --btn-secondary-border--action: var(--color-primary);
+  --btn-secondary-bg--action: var(--color-primary);
+
+  /*
+  * Inputs.
+  */
+  ...
+```
+
+## 3. variables.scss  
+**Descripton:** 
 * Contains any variable except color variables - spaces(padding/margin), font sizes, fonts, etc.
 
 <details>
 <summary>Example: variables.scss</summary>
 <div> 
 
-```css
+```scss
 /*
 * Font.
 */
@@ -166,6 +233,31 @@ $sidebar-title-font-size: $font-size-lg;
 
 </div>
 </details>
+
+**Rules:** 
+1. Variable name must start with a block name like this `$card-spaces:...` or `$sidenav-width:...` (The ide hint system works better in this case);
+1. Divide your code into logical blocks with indentation;
+1. Write comments where needed;   
+1. Put `.` at the end of each comment `// Your comment here.` (so that the other developer understands that part of the comment has not been lost);
+
+**Example**   
+```
+/*
+* Tabs.
+*/
+$tab-spaces: 0 $space-base;
+$tab-head-width: 150px;
+$tab-head-border: 3px;
+
+/*
+* Sidebar.
+*/
+$sidebar-spaces: $space-base;
+$sidebar-width: 300px;
+$sidebar-title-font-family: $font-family-extra-bold;
+$sidebar-title-font-size: $font-size-lg;
+```
+...
 
 # Class creation rules
 ...content here...
