@@ -7,7 +7,7 @@
    - [Creating the variables.scss file](#user-content-3-creating-the-variablesscss-file)
 1. [Class creation rules](#user-content-class-creation-rules)
 1. [Rules for creating a file structure](#user-content-rules-for-creating-a-file-structure)
-1. [.csslint]()(#user-content-csslint)
+1. [.csslint](#user-content-csslint)
 1. [Accessibility](#user-content-accessibility)
 
 # Variable storage system
