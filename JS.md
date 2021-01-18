@@ -13,7 +13,7 @@ _...content here..._
 # JsDoc
 An example of a function description - [read more JsDoc](https://jsdoc.app/tags-param.html)
 
-## Method and function comments
+### Method and function comments
 
 **wrong:**
 
