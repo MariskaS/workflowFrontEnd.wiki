@@ -1,5 +1,19 @@
+[Google Example](https://google.github.io/styleguide/jsguide.html) 
+
+# Content
+1. [Formatting](#user-content-formatting)
+1. [JsDoc](#user-content-jsdoc)
+   - [Method and function comments](#user-content-method-and-function-comments)
+1. [Imports](#user-content-imports)
+1. [.eslint](#user-content-eslint)
+
+# Formatting
+_...content here..._
+
 # JsDoc
 An example of a function description - [read more JsDoc](https://jsdoc.app/tags-param.html)
+
+## Method and function comments
 
 **wrong:**
 
@@ -74,7 +88,7 @@ import profileImg from '../../images/Antonio_Pic.jpg'
 import '../../styles/pages/team.scss'
 ```
 
-# .eslint
+## .eslint
 Use [eslint-config-google](https://github.com/google/eslint-config-google)
 ```js
 {
