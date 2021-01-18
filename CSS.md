@@ -1,3 +1,15 @@
+# Content
+1. [Variable storage system](#user-content-variable-storage-system)
+   - [Build a structure](#user-content-1-build-a-structure)
+   - [Creating the variables-theme.scss file](#user-content-2-creating-the-variables-themescss-file)
+      - [Implementation - Step 1](#user-content-implementation---step-1)
+      - [Implementation - Step 2](#user-content-implementation---step-2)
+   - [Creating the variables.scss file](#user-content-3-creating-the-variablesscss-file)
+1. [Class creation rules](#user-content-class-creation-rules)
+1. [Rules for creating a file structure](#user-content-rules-for-creating-a-file-structure)
+1. [.csslint]()(#user-content-csslint)
+1. [Accessibility](#user-content-accessibility)
+
 # Variable storage system
 ## 1. Build a structure
 ```
@@ -10,7 +22,7 @@ styles/
 
 ![variableStructure](https://github.com/MariskaS/workflowFrontEnd/blob/main/img/variableStructure.JPG) 
 
-## 2. variables-theme.scss  
+## 2. Creating the variables-theme.scss file  
 **Descripton:** 
 * Contains only colors;
 * Regardless of the preprocessor used, **color variables created in pure CSS**;
@@ -84,8 +96,8 @@ body {
 </div>
 </details>
 
-### [Implementation - Step 1]: Ask the designer StyleGuide 
-If there is no StyleGuide, build it with HTML, it will speed up and simplify the work with the application in the future. 
+### Implementation - Step 1
+Ask the designer StyleGuide. If there is no StyleGuide, build it with HTML, it will speed up and simplify the work with the application in the future. 
  
 **Example [HTML StyleGuide]:**   
 ![Example: HTML StyleGuide](https://github.com/MariskaS/workflowFrontEnd/blob/main/gif/HTMLStyleGuide.gif)   
@@ -93,7 +105,8 @@ If there is no StyleGuide, build it with HTML, it will speed up and simplify the
 **Example [designer StyleGuide]:**   
 ![styleGuide](https://github.com/MariskaS/workflowFrontEnd/blob/main/img/styleGuide.jpg)  
 
-### [Implementation - Step 2]: Write all colors from StyleGuide to `variables-theme.scss` 
+### Implementation - Step 2
+Write all colors from StyleGuide to `variables-theme.scss` 
 
 **Example:** 
 ```
@@ -153,7 +166,7 @@ If there is no StyleGuide, build it with HTML, it will speed up and simplify the
   ...
 ```
 
-## 3. variables.scss  
+## 3. Creating the variables.scss file 
 **Descripton:** 
 * Contains any variable except color variables - spaces(padding/margin), font sizes, fonts, etc.
 
@@ -270,6 +283,4 @@ $sidebar-title-font-size: $font-size-lg;
 # .csslint
 ...content here...
 # Accessibility
-...content here...
-# Code Commenting
 ...content here...
