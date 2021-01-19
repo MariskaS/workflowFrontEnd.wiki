@@ -1,4 +1,5 @@
 # Content
+1. [File naming](#user-content-file-naming)
 1. [Variable storage system](#user-content-variable-storage-system)
    - [Build a structure](#user-content-1-build-a-structure)
    - [Creating the variables-theme.scss file](#user-content-2-creating-the-variables-themescss-file)
@@ -9,6 +10,16 @@
 1. [Rules for creating a file structure](#user-content-rules-for-creating-a-file-structure)
 1. [.csslint](#user-content-csslint)
 1. [Accessibility](#user-content-accessibility)
+
+# File naming 
+1. If the file content does not compile to CSS then the file name starts with an underscore.    
+**Example:**  
+```
+_variables.scss 
+_mixins.scss 
+```
+
+
 
 # Variable storage system
 ## 1. Build a structure
