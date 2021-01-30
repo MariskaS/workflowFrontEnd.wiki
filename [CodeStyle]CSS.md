@@ -10,6 +10,7 @@
 1. [Rules for creating a file structure](#user-content-rules-for-creating-a-file-structure)
 1. [.csslint](#user-content-csslint)
 1. [Accessibility](#user-content-accessibility)
+1. [Imports](#user-content-imports)
 
 # File naming 
 1. If the file content does not compile to CSS then the file name starts with an underscore.    
